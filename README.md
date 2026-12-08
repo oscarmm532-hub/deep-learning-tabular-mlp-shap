@@ -12,7 +12,7 @@ flowchart LR
 ```
 
 ## Neural Convergence & Explainability Report
-![Deep Tabular MLP & SHAP Report](deep_tabular_shap_report.png)
+<img width="531" height="151" alt="image" src="https://github.com/user-attachments/assets/a6fb87f1-2688-4edb-a4d4-9efd81d9695d" />
 
 ## Project Structure
 * `src/tabular_mlp_shap.py` — Generates synthetic industrial equipment telemetry with multiplicative and sinusoidal fault interactions, trains an L2-regularized 3-hidden-layer MLP with early stopping, enumerates exact $2^M$ Shapley coalition expectations for global and instance-level attribution, and outputs `deep_tabular_shap_report.png`.
@@ -31,4 +31,3 @@ pip install -r requirements.txt
 python src/tabular_mlp_shap.py
 ```
 
-<img width="531" height="151" alt="image" src="https://github.com/user-attachments/assets/a6fb87f1-2688-4edb-a4d4-9efd81d9695d" />
