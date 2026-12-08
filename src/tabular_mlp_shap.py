@@ -76,7 +76,7 @@ def compute_exact_shapley_values(
         tiled_bg[:, list(subset)] = repeated_x
 
       preds = model_predict_fn(tiled_bg).reshape(n_samples, n_bg).mean(axis=1)
-      coalition_preds[subset_set.__class__(subset)] = preds
+      coalition_preds[frozenset(subset)] = preds
 
   # Combinar contribuciones marginales exactas para cada feature i
   for i in range(n_features):
